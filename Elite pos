@@ -1,0 +1,31 @@
+ELITE POS
+
+Sales
+   ├─ Bill Entry
+   ├─ Sales Return
+   ├─ Hold Bill
+   └─ Miscellaneous (Shelf Labels)
+
+Purchase
+   ├─ Purchase Order (LPO)
+   ├─ Purchase Entry
+   ├─ Purchase Return
+   └─ Supplier Ledger
+
+Inventory
+   ├─ Item Master
+   ├─ Stock Adjustment
+   ├─ Stock Transfer
+   └─ Barcode Printing
+
+Reports
+   ├─ Sales Report
+   ├─ Stock Report
+   ├─ Purchase Report
+   └─ Low Stock Report
+
+Tools
+   ├─ User Manager
+   ├─ Supplier Manager
+   ├─ Price Update
+   └─ System Settings
